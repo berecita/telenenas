@@ -23,7 +23,7 @@ TELECHAT es una aplicación de mensajería de escritorio desarrollada en C++17 p
 
 Desde Windows, Linux o macOS se puede administrar el servidor por SSH. El comando escrito en esa sesión se ejecuta en el **equipo Linux remoto**. Windows dispone de un ejecutable de cliente. El servidor usa sockets POSIX y el proyecto no incluye un servidor nativo de Windows.
 
-**Desde la computadora del responsable**, abre una terminal y entra con la llave y la cuenta Linux asignadas. Sustituye los dos valores de ejemplo:
+**Desde la computadora del responsable** (un miembro del equipo), abre una terminal y entra con la llave y la cuenta Linux asignadas. Sustituye los dos valores de ejemplo:
 
 ```bash
 ssh ludwikamdl@3.149.102.2 -i "SisDist.pem" 
